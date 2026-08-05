@@ -1,0 +1,4 @@
+﻿Project,Folder,Files
+🗂 Full ZIP Build,MegaBuild/full-zip/,"index.html, login.html, style.css, commander.js, _redirects"
+🔵 Blueprint Repo,MegaBuild/blueprint-repo/,"blueprint.sh + 5 scripts, infra/, src/"
+⚡ Bootstrap ZIP,MegaBuild/bootstrap-zip/,"index.html, custom.css, app.js + Bootstrap 5.3.3 CSS & JS (bundled, ~313 KB raw)"
